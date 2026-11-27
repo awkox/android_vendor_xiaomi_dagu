@@ -1,0 +1,22 @@
+#group for skip flush, while rotating
+SkipFlushWhileRotating
+{
+    com.sf.activity
+    {
+        times:300
+    }
+    com.sdiread.kt.ktandroid
+    {
+        times:300
+    }
+    com.tencent.mtt
+    {
+        times:500
+    }
+}
+
+#group for skip flush, while flash state is not changed
+SkipFlushforFlash
+{
+    com.fenbi.android.zhaojiao
+}
